@@ -51,7 +51,6 @@ Working on practical data analytics projects using Python and data analysis tool
 - **[Loan Prediction](https://github.com/Ahmad-Ali01/Loan-Prediction-)** — Machine learning project that predicts loan approval, built with Python in a Jupyter Notebook.
 - **[Google Play Store EDA](https://github.com/Ahmad-Ali01/Google-play-store-)** — Exploratory data analysis of the Google Play Store dataset to uncover app trends and insights.
 
-
 ## GitHub Stats
 
 <p align="center">

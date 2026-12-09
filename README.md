@@ -47,8 +47,10 @@ Working on practical data analytics projects using Python and data analysis tool
 
 ## Featured Projects
 
+- **[Fake Currency Detection (NoteCheck)](https://github.com/Ahmad-Ali01/Fake-Currency-Detection)** — Final Year Project: AI-powered counterfeit banknote detection using a DeiT Vision Transformer (97.88% accuracy), with a FastAPI backend, React dashboard and Flutter mobile app.
 - **[Loan Prediction](https://github.com/Ahmad-Ali01/Loan-Prediction-)** — Machine learning project that predicts loan approval, built with Python in a Jupyter Notebook.
 - **[Google Play Store EDA](https://github.com/Ahmad-Ali01/Google-play-store-)** — Exploratory data analysis of the Google Play Store dataset to uncover app trends and insights.
+
 
 ## GitHub Stats
 
